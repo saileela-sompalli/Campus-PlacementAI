@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 430" role="img" aria-labelledby="title desc">
+  <title id="title">Campus and student analytics</title>
+  <desc id="desc">Students stand before a campus building beside a placement outcome chart.</desc>
+  <defs><linearGradient id="campus" x1="0" x2="1"><stop stop-color="#7dd3fc"/><stop offset="1" stop-color="#5eead4"/></linearGradient></defs>
+  <circle cx="300" cy="208" r="174" fill="#153452" stroke="#2c5473" stroke-width="2"/>
+  <path d="M104 282h390v18H104zM142 166h312v116H142z" fill="#e8f1f8"/>
+  <path d="M126 166 298 92l174 74z" fill="url(#campus)"/><path d="M277 92V58h42v34" fill="#c8e8ef"/>
+  <path d="M178 190h34v42h-34zm62 0h34v42h-34zm62 0h34v42h-34zm62 0h34v42h-34z" fill="#65a3b6"/>
+  <path d="M273 235h52v47h-52z" fill="#0f766e"/>
+  <rect x="366" y="83" width="153" height="112" rx="14" fill="#fff" stroke="#d5e4ed" stroke-width="3"/>
+  <path d="M389 164v-23h19v23m12 0v-42h19v42m12 0v-58h19v58m12 0v-35h19v35" fill="#0f766e" opacity=".85"/>
+  <path d="M390 174h115" stroke="#dce6ee" stroke-width="3"/>
+  <circle cx="175" cy="316" r="28" fill="#f2bf9f"/><path d="M143 403v-48q32-34 65 0v48" fill="#2563eb"/>
+  <path d="M150 290q23-30 50 0l-4 13h-43z" fill="#10233f"/>
+  <circle cx="258" cy="328" r="27" fill="#9b6247"/><path d="M224 411v-43q33-35 68 0v43" fill="#0f766e"/>
+  <path d="M231 302q25-28 53-1l-3 11h-48z" fill="#202d43"/>
+  <path d="M344 328q34-17 62 4v37q-32 20-62 0z" fill="#f3f8fc" stroke="#b6c9d8" stroke-width="3"/>
+  <path d="M356 341h38m-38 10h31" stroke="#0f766e" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="493" cy="290" r="7" fill="#5eead4"/><circle cx="120" cy="126" r="6" fill="#7dd3fc"/>
+</svg>

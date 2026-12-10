@@ -1,0 +1,60 @@
+{
+  "chosen_model": "Random Forest Regressor",
+  "features": [
+    "cgpa",
+    "branch",
+    "college_tier",
+    "python_skill",
+    "dsa_skill",
+    "ml_skill",
+    "web_dev_skill",
+    "coding_score",
+    "communication_score",
+    "aptitude_score",
+    "internships",
+    "projects",
+    "backlogs",
+    "resume_score",
+    "skill_score"
+  ],
+  "excluded_features": [
+    "company_type",
+    "job_role",
+    "placed",
+    "salary_lpa",
+    "student_id",
+    "student_name"
+  ],
+  "placed_training_records": 7702,
+  "test_size": 1541,
+  "models": {
+    "Linear Regression": {
+      "mae": 10.085869840276539,
+      "rmse": 12.490568700845504,
+      "r2": 0.4376956428688641
+    },
+    "Random Forest Regressor": {
+      "mae": 7.992991549604722,
+      "rmse": 10.302114569046688,
+      "r2": 0.6174750434172457
+    }
+  },
+  "model_version": {
+    "version": "20261210_141242_faf585",
+    "kind": "salary",
+    "model": "Random Forest Regressor",
+    "artifact": "versions\\salary_20261210_141242_faf585.pkl",
+    "sha256": "e71d6137c3f8142f43f772fbbab9c89821fdeaf9ea932efe3930976a5eac2134",
+    "trained_at": "2026-12-10T08:42:42.397220+00:00",
+    "evaluation": {
+      "mae": 7.992991549604722,
+      "rmse": 10.302114569046688,
+      "r2": 0.6174750434172457
+    }
+  },
+  "target_scale": "Original salary_lpa field; real-world units are unverified.",
+  "selection_rule": "Lowest held-out MAE.",
+  "hyperparameter_tuning": {
+    "enabled": false
+  }
+}

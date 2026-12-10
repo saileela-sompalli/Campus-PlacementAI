@@ -1,0 +1,29 @@
+.venv/
+.env
+__pycache__/
+.pytest_cache/
+*.py[cod]
+database/*.db
+models/*.pkl
+models/versions/*.pkl
+models/prediction_history.jsonl
+database/saved_*.json
+dataset/raw/uploads/
+reports/generated/*
+!reports/generated/.gitkeep
+logs/*.log*
+
+# Additional exclusions
+venv/
+.env.*
+!.env.example
+*.log
+.streamlit/secrets.toml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Do not publish student datasets or generated data
+dataset/raw/
+dataset/cleaned/
+dataset/processed/

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">CampusPlacementAI</title>
+  <rect x="1" y="1" width="62" height="62" rx="15" fill="#0d1728" stroke="#2e4059" stroke-width="2"/>
+  <path d="M10 27 32 15l22 12-22 12z" fill="#5eead4"/>
+  <path d="M18 34v11q14 12 28 0V34L32 42z" fill="#f8fafc"/>
+  <path d="M32 42v13m-5 0h10" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round"/>
+  <path d="M54 27v13" stroke="#5eead4" stroke-width="3" stroke-linecap="round"/>
+</svg>
