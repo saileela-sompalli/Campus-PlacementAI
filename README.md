@@ -1,3 +1,4 @@
+HEAD
 # CampusPlacementAI
 
 **Campus Placement Analytics, Prediction and Agentic AI System**
@@ -90,3 +91,6 @@ The test suite covers dataset validation and multiple file upload, SQL safety an
 - [Viva guide](docs/VIVA_GUIDE.md) — system and ML explanations, demo sequence and likely questions.
 - Supporting references: [detailed architecture](docs/ARCHITECTURE.md), [ML methodology](docs/ML_METHODOLOGY.md), [MySQL setup](docs/MYSQL_SETUP.md) and [demo script](docs/DEMO_SCRIPT.md).
 
+# Campus-PlacementAI
+Campus Placement Analytics, Prediction and Agentic AI System
+8b3e4ca1fbc985e54e2b6ccd9b488587ab865e1e
